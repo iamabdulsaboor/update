@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Dashboard</title>
+        <link href="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/style.min.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/litepicker/dist/css/litepicker.css" rel="stylesheet" />
+        <link href="css/styles.css" rel="stylesheet" />
+        <link rel="icon" type="image/x-icon" href="assets/img/favicon.png" />
+        <script data-search-pseudo-elements="" defer="" src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/js/all.min.js" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.js" crossorigin="anonymous"></script>
+   <style>
+    .white{
+        color: white !important;
+    }
+   </style>
+    </head>
+    <body class="nav-fixed">
+        <nav class="topnav navbar navbar-expand shadow justify-content-between justify-content-sm-start navbar-light bg-white" id="sidenavAccordion">
+            <!-- Sidenav Toggle Button-->
+            <button class="btn btn-icon btn-transparent-dark order-1 order-lg-0 me-2 ms-lg-2 me-lg-0" id="sidebarToggle"><i data-feather="menu"></i></button>
+            <!-- Navbar Brand-->
+            <a class="navbar-brand pe-3 ps-4 ps-lg-2" href="index.html">Admin Panel</a>
+            <!-- Navbar Search Input-->
+            <!-- Navbar Items-->
+            <ul class="navbar-nav align-items-center ms-auto">
+                <!-- Navbar Search Dropdown-->
+                <!-- User Dropdown-->
+                <li class="nav-item dropdown no-caret dropdown-user me-3 me-lg-4">
+                    <a class="btn btn-icon btn-transparent-dark dropdown-toggle" id="navbarDropdownUserImage" href="javascript:void(0);" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img class="img-fluid" src="assets/img/illustrations/profiles/profile-1.png" /></a>
+                    <div class="dropdown-menu dropdown-menu-end border-0 shadow animated--fade-in-up" aria-labelledby="navbarDropdownUserImage">
+                        <h6 class="dropdown-header d-flex align-items-center">
+                            <img class="dropdown-user-img" src="assets/img/illustrations/profiles/profile-1.png" />
+                            <div class="dropdown-user-details">
+                                <div class="dropdown-user-details-name">Valerie Luna</div>
+                                <div class="dropdown-user-details-email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3a4c564f545b7a5b555614595557">[email&#160;protected]</a></div>
+                            </div>
+                        </h6>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#!">
+                            <div class="dropdown-item-icon"><i data-feather="settings"></i></div>
+                            Setting
+                        </a>
+                        <a class="dropdown-item" href="#!">
+                            <div class="dropdown-item-icon"><i data-feather="log-out"></i></div>
+                            Logout
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <div id="layoutSidenav">
+            <div id="layoutSidenav_nav">
+                <nav class="sidenav shadow-right sidenav-light">
+                    <div class="sidenav-menu">
+                        <div class="nav accordion" id="accordionSidenav">
+    
+                            <!-- Sidenav Menu Heading (Core)-->
+                            <div class="sidenav-menu-heading"></div>
+                            <!-- Sidenav Accordion (Dashboard)-->
+                            <a class="nav-link" href="index.html">
+                                <div class="nav-link-icon"><i class="fa-solid fa-gauge-simple"></i></div>
+                                Dashboards
+                            </a>
+    
+                            <div class="sidenav-menu-heading">Custom</div>
+                            <!-- Sidenav Accordion (Flows)-->
+                            <a class="nav-link pt-4 " href="javascript:void(0);" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFlows" aria-expanded="false" aria-controls="collapseFlows">
+                                <div class="nav-link-icon"><i data-feather="user"></i></div>
+                                User Administration
+                                <div class="sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse " id="collapseFlows" data-bs-parent="#accordionSidenav">
+                                <nav class="sidenav-menu-nested nav">
+                                    <a class="nav-link pt-4" href="adduser.html"> Add User</a>
+                                    <a class="nav-link pt-4" href="userlist.html"> User List</a>
+                                </nav>
+                            </div>
+                            <!-- Sidenav Accordion (Flows)-->
+                            <a class="nav-link pt-5 " href="javascript:void(0);" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFlows1" aria-expanded="false" aria-controls="collapseFlows1">
+                                <div class="nav-link-icon"><i data-feather="user"></i></div>
+                                Moderators
+                                <div class="sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse " id="collapseFlows1" data-bs-parent="#accordionSidenav">
+                                <nav class="sidenav-menu-nested nav">
+                                    <a class="nav-link pt-4" href="addModerators.html"> Add Moderators</a>
+                                    <a class="nav-link pt-4" href="Moderatorslist.html"> Moderators List</a>
+                                </nav>
+                            </div>
+                            <a class="nav-link pt-5" href="Packages.html">
+                                <div class="nav-link-icon"><i  data-feather="dollar-sign"></i></div>
+                                Packages
+                            </a>
+                            <a class="nav-link pt-5" href="Reports.html">
+                                <div class="nav-link-icon"><i class="fa-regular fa-file"></i></div>
+                                Reports
+                            </a>
+                            <a class="nav-link pt-5" href="Products-Report.html">
+                                <div class="nav-link-icon"><i class="fa-regular fa-file-lines"></i></div>
+                                Products Report
+                            </a>
+                            <a class="nav-link pt-5" href="Revenue-Report.html">
+                                <div class="nav-link-icon"><i class="fa-regular fa-paste"></i></div>
+                                Revenue Report
+                            </a>
+                            <a class="nav-link pt-5" href="Promotion.html">
+                                <div class="nav-link-icon"><i class="fa-regular fa-bell"></i></div>
+                                Promotion
+                            </a>
+                            <!-- Sidenav Link (Tables)-->
+                          
+                            <a class="nav-link pt-5 " href="javascript:void(0);" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFlows2" aria-expanded="false" aria-controls="collapseFlows2">
+                            <div class="nav-link-icon"><i data-feather="settings"></i></div>
+                            General
+                            <div class="sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                        </a>
+                        <div class="collapse " id="collapseFlows2" data-bs-parent="#accordionSidenav">
+                            <nav class="sidenav-menu-nested nav">
+                                <a class="nav-link pt-4" href="Setting.html"> Setting</a>
+                                <a class="nav-link pt-4" href="password.html"> Change Password</a>
+                            </nav>
+                        </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div id="layoutSidenav_content">
+                <main>
+                    <!-- Main page content-->
+                    <div class="container-xl px-4 mt-4">
+                        <!-- Knowledge base home header option-->
+                      
+                    
+                       
+                        <!-- Knowledge base main category card 1-->
+                        <div class="card mb-4 mt-5">
+                            <div class="card-header">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <h4 class="mb-0 mt-2">Users Report</h4>
+                                    </div>
+                                    
+                                 </div>
+                            </div>
+                            <div class="card-body">
+                                <table id="datatablesSimple">
+                                    <thead>
+                                        <tr>
+                                            <th>Id</th>
+                                            <th>User Name</th>
+                                            <th>EMAIL</th>
+                                            <th>Number</th>
+                                             <th>Package</th>
+                                            <th>Joined Date</th>
+                                            <th> Total Paid</th>
+                                             <th> Expiry Date</th>
+                                           
+                                        </tr>
+                                    </thead>
+                                    <tfoot>
+                                        <tr>
+                                            <th>Id</th>
+                                            <th>User Name</th>
+                                            <th>EMAIL</th>
+                                            <th>Number</th>
+                                             <th>Package</th>
+                                            <th>Joined Date</th>
+                                            <th> Total Paid</th>
+                                             <th> Expiry Date</th>
+                                            
+                                        </tr>
+                                    </tfoot>
+                                  <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>giuseppe macchia</td>
+                                        <td>giuseppe7@gmail.com</td>
+                                        <td>+4412355656</td>
+                                        <td>Basic</td>
+                                        <td>17-1-2025</td>
+                                        <td>$50</td>
+                                        <td>17-2-2025</td>
+                                        
+
+                                    </tr>
+                                   
+                                  </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+
+                <footer class="footer-admin mt-auto footer-light">
+                    <div class="container-xl px-4">
+                        <div class="row">
+                            <div class="col-md-6 small">Copyright © Your Website 2025</div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+        <script src="js/scripts.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js" crossorigin="anonymous"></script>
+        <script src="assets/demo/chart-area-demo.js"></script>
+        <script src="assets/demo/chart-bar-demo.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js" crossorigin="anonymous"></script>
+        <script src="js/datatables/datatables-simple-demo.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/litepicker/dist/bundle.js" crossorigin="anonymous"></script>
+        <script src="js/litepicker.js"></script>
+        <!-- <script src="https://assets.startbootstrap.com/js/sb-customizer.js"></script>
+        <sb-customizer project="sb-admin-pro"></sb-customizer> -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v84a3a4012de94ce1a686ba8c167c359c1696973893317" integrity="sha512-euoFGowhlaLqXsPWQ48qSkBSCFs3DPRyiwVu3FjR96cMPx+Fr+gpWRhIafcHwqwCqWS42RZhIudOvEI+Ckf6MA==" data-cf-beacon='{"rayId":"82048c5b9a671c94","version":"2023.10.0","token":"6e2c2575ac8f44ed824cef7899ba8463"}' crossorigin="anonymous"></script>
+</body>
+</html>
